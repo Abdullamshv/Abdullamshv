@@ -25,7 +25,7 @@ Software Engineering student at Asia Pacific University (APU), building web and 
 
 **Tools & Practices**
 
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github_actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![Playwright](https://img.shields.io/badge/playwright-45ba4b?style=for-the-badge&logo=playwright&logoColor=white) ![Ollama](https://img.shields.io/badge/ollama-000000?style=for-the-badge&logo=ollama&logoColor=white) ![Telegram](https://img.shields.io/badge/telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white) ![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
+![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github_actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![Playwright](https://img.shields.io/badge/playwright-45ba4b?style=for-the-badge&logo=playwright&logoColor=white) ![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
 
 ---
 
@@ -44,8 +44,8 @@ Software Engineering student at Asia Pacific University (APU), building web and 
 
 | Project | Stack | Highlights |
 |---|---|---|
-| 🩸 [**Clinical Blood Index Calculator**](https://github.com/Abdullamshv/Index) | React 19, TypeScript, Tailwind CSS, Django REST, PostgreSQL | Frontend for a decision-support tool that computes 14 blood indices. All clinical status is rendered verbatim from the API. Built in a 2-person team with CI |
-| 🤖 **AI Job-Application Agent** | Python, Playwright, Ollama (Llama 3), Telegram | Adapted an open-source HH.ru auto-responder and added a LinkedIn Easy Apply agent. LLM vacancy filtering and tailored answers, with reports via Telegram |
+| 🩸 [**Clinical Blood Index Calculator**](https://app.indexa.asia/login) | React 19, TypeScript, Tailwind CSS, Django REST, PostgreSQL | Frontend for a decision-support tool that computes 14 blood indices. All clinical status is rendered verbatim from the API. Built in a 2-person team with CI. Private project: sign-in is for medical staff only |
+| 🛒 [**Dopamart**](https://dopamart.vercel.app/) | Next.js, React, TypeScript, Tailwind CSS, Zustand, Framer Motion | Demo online store: product catalogue with category, sort and price filters, cart and favorites |
 | 📈 [**FinFinEdu Web Platform**](https://github.com/Abdullamshv/finfin-web) | Next.js, TypeScript, next-intl, Tailwind CSS | Five-language site with a Finnhub news feed (AbortController cancellation, archive fallback), plus quiz and team sections |
 
 

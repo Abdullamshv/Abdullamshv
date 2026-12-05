@@ -6,11 +6,6 @@
 Software Engineering student at Asia Pacific University (APU), building web and mobile applications end to end. I work with React, Next.js, TypeScript and Python, integrate REST APIs and third-party services, and use an AI-assisted workflow (Claude) to ship faster without lowering code quality.
 </p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/abdulla-mashayev/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:abdullamshv@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-</p>
-
 ---
 
 ### 🛠 Tech Stack & Tools
@@ -44,14 +39,12 @@ Software Engineering student at Asia Pacific University (APU), building web and 
 
 | Project | Stack | Highlights |
 |---|---|---|
-| 🩸 [**Clinical Blood Index Calculator**](https://app.indexa.asia/login) | React 19, TypeScript, Tailwind CSS, Django REST, PostgreSQL | Frontend for a decision-support tool that computes 14 blood indices. All clinical status is rendered verbatim from the API. Built in a 2-person team with CI. Private project: sign-in is for medical staff only |
+| 🤝 [**SkillBridge**](https://github.com/Abdullamshv/SkillBridge) | Next.js 16, TypeScript, Apollo, Django 6, Strawberry GraphQL | Solo project. Student-to-SME services marketplace for Malaysia: task marketplace, simulated escrow payment flow (test mode), server-enforced status transitions, reviews and ratings, chat threads with file attachments |
 | 🛒 [**Dopamart**](https://dopamart.vercel.app/) | Next.js, React, TypeScript, Tailwind CSS, Zustand, Framer Motion | Demo online store: product catalogue with category, sort and price filters, cart and favorites |
 | 📈 [**FinFinEdu Web Platform**](https://github.com/Abdullamshv/finfin-web) | Next.js, TypeScript, next-intl, Tailwind CSS | Five-language site with a Finnhub news feed (AbortController cancellation, archive fallback), plus quiz and team sections |
 
 
-### 📫 Connect with Me
+### 📍 Location & Languages
 
-- 📧 **Email:** abdullamshv@gmail.com
-- 💼 **LinkedIn:** [abdulla-mashayev](https://www.linkedin.com/in/abdulla-mashayev/)
 - 📍 **Location:** Kuala Lumpur, Malaysia
 - 🌍 **Languages:** English (Fluent), Turkmen (Fluent), Russian (Fluent)
